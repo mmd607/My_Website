@@ -292,3 +292,20 @@ svg {
 
 /* The menu icon was almost invisible on its light button. */
 .mh-menu-icon { color: #111 !important; }
+
+/* Moving project headers above the grid. */
+.mh-showcase { position: relative; overflow: hidden; margin: 0 0 56px; padding-bottom: 44px; }
+.mh-showcase .swiper-slide { display: block; height: auto; opacity: .35; transition: opacity .6s ease; }
+.mh-showcase .swiper-slide-active { opacity: 1; }
+.mh-showcase img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.mh-showcase a:focus-visible { outline: 3px solid var(--mh-blue); outline-offset: -3px; border-radius: 18px; }
+.mh-showcase-dots { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: center; gap: 4px; }
+.mh-showcase-dots .swiper-pagination-bullet { width: 24px; height: 24px; margin: 0 !important; background: none; opacity: 1; position: relative; }
+.mh-showcase-dots .swiper-pagination-bullet::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: #b9b9b1; transition: background-color .3s ease; }
+.mh-showcase-dots .swiper-pagination-bullet-active::after { background: var(--mh-blue); }
+
+/* Research in progress. */
+.research-now { list-style: none; margin: 0 0 38px; padding: 0; }
+.research-now li { display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding: 16px 0; border-top: 1px solid #cfd6ee; line-height: 1.6; }
+.research-now span { color: #55564f; }
+@media (max-width: 767px) { .research-now li { grid-template-columns: 1fr; gap: 4px; } }
