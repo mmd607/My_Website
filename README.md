@@ -26,6 +26,15 @@ I am an undergraduate Computer Engineering student specializing in **Artificial 
 
 *   **🦴 Medical Computer Vision (Fracture Detection):** AI-powered image analysis tool utilizing deep learning for automated bone fracture detection from radiographic scan data with an interactive UI.
 *   **🤖 Custom AI Agent Framework:** Autonomous PDF parsing and text/data extraction pipeline built with Python and modern agentic architectures.
+*   **[Lip Reading from Video](https://github.com/mmd607/lip-reading):** reads lips without the sound; word error for one unseen speaker fell from 56.5% to 7.7% after learning from two others (fixed vocabulary).
+*   **[Who Is Speaking?](https://github.com/mmd607/who-is-speaking):** matches a voice with the right mouth; 98% correct among 3 talking faces with 1 s of sound.
+*   **[Mechanistic Interpretability](https://github.com/mmd607/mechanistic-interpretability):** finds and tests the algorithm a small transformer learned.
+*   **[Adversarial Robustness](https://github.com/mmd607/adversarial-robustness):** attacks, certificates and exact verification compared on the same networks.
+*   **[Causal Discovery](https://github.com/mmd607/causal-discovery):** five methods scored against known graphs.
+*   **[LLM Inference Engine](https://github.com/mmd607/llm-inference-engine):** KV cache, paging, continuous batching and speculative decoding from scratch.
+*   **[CV Project Builder](https://github.com/mmd607/cv-project-builder):** a skill for coding agents: topic and dataset in, trained vision model out.
+*   **[Media Automation Builder](https://github.com/mmd607/media-automation-builder):** a skill that turns a list into posters, carousels and videos.
+*   **[Belt Tracking](https://github.com/mmd607/belt_tracking):** counts and checks parts on a conveyor belt.
 *   **🔬 Scientific Research Manuscripts:** Active research contributions targeting high-impact journals (e.g., *Scientific Reports* - Nature Portfolio) focused on cutting-edge AI methodologies.
 
 ---
@@ -36,7 +45,7 @@ I am an undergraduate Computer Engineering student specializing in **Artificial 
   <img src="https://github-readme-stats.vercel.app/api?username=mmd607&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Mohammad's GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-stacks/?username=mmd607&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmd607&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top Languages" />
 </p>
 
 ---
