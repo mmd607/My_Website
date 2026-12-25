@@ -299,9 +299,9 @@ svg {
 .mh-showcase .swiper-slide-active { opacity: 1; }
 .mh-showcase img { display: block; width: 100%; height: auto; border-radius: 18px; }
 .mh-showcase a:focus-visible { outline: 3px solid var(--mh-blue); outline-offset: -3px; border-radius: 18px; }
-.mh-showcase-dots { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: center; gap: 4px; }
+.mh-showcase-dots { position: absolute; bottom: 0; left: 0; right: 0; display: flex; justify-content: center; gap: clamp(0px, .3vw, 4px); }
 .mh-showcase-dots .swiper-pagination-bullet { width: 24px; height: 24px; margin: 0 !important; background: none; opacity: 1; position: relative; }
-.mh-showcase-dots .swiper-pagination-bullet::after { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: #b9b9b1; transition: background-color .3s ease; }
+.mh-showcase-dots .swiper-pagination-bullet::after { content: ""; position: absolute; width: 8px; height: 8px; left: calc(50% - 4px); top: calc(50% - 4px); border-radius: 50%; background: #b9b9b1; transition: background-color .3s ease; }
 .mh-showcase-dots .swiper-pagination-bullet-active::after { background: var(--mh-blue); }
 
 /* Research in progress. */

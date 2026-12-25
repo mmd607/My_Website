@@ -35,6 +35,14 @@ I am an undergraduate Computer Engineering student specializing in **Artificial 
 *   **[CV Project Builder](https://github.com/mmd607/cv-project-builder):** a skill for coding agents: topic and dataset in, trained vision model out.
 *   **[Media Automation Builder](https://github.com/mmd607/media-automation-builder):** a skill that turns a list into posters, carousels and videos.
 *   **[Belt Tracking](https://github.com/mmd607/belt_tracking):** counts and checks parts on a conveyor belt.
+*   **[Diffusion Models from Scratch](https://github.com/mmd607/diffusion-models):** trains a class-conditional diffusion model and measures samplers, guidance and memorisation.
+*   **[Neural Radiance Fields](https://github.com/mmd607/nerf-from-scratch):** learns a 3D scene from images; images and depth are scored against an exact ray tracer.
+*   **[RLHF & DPO Lab](https://github.com/mmd607/rlhf-dpo-lab):** measures reward hacking on a task where the true reward is known.
+*   **[Conformal Prediction](https://github.com/mmd607/conformal-uq):** prediction intervals with guarantees, scored by exact conditional coverage.
+*   **[Vector Search Engine](https://github.com/mmd607/vector-search-engine):** IVF, product quantization, HNSW and LSH in NumPy, compared with exact search.
+*   **[Private Federated Learning](https://github.com/mmd607/private-federated-learning):** federated learning and differential privacy from scratch, with the cost of each measured.
+*   **[Autodiff Framework](https://github.com/mmd607/autodiff-framework):** a small deep learning framework in NumPy, checked step by step against PyTorch.
+*   **[Visual Inspection AI](https://github.com/mmd607/visual-inspection-ai):** finds surface defects with and without labels (synthetic images).
 *   **🔬 Scientific Research Manuscripts:** Active research contributions targeting high-impact journals (e.g., *Scientific Reports* - Nature Portfolio) focused on cutting-edge AI methodologies.
 
 ---
