@@ -24,8 +24,6 @@ I am an undergraduate Computer Engineering student specializing in **Artificial 
 
 ### 🛠️ Featured Projects & Research
 
-*   **🦴 Medical Computer Vision (Fracture Detection):** AI-powered image analysis tool utilizing deep learning for automated bone fracture detection from radiographic scan data with an interactive UI.
-*   **🤖 Custom AI Agent Framework:** Autonomous PDF parsing and text/data extraction pipeline built with Python and modern agentic architectures.
 *   **[Lip Reading from Video](https://github.com/mmd607/lip-reading):** reads lips without the sound; word error for one unseen speaker fell from 56.5% to 7.7% after learning from two others (fixed vocabulary).
 *   **[Who Is Speaking?](https://github.com/mmd607/who-is-speaking):** matches a voice with the right mouth; 98% correct among 3 talking faces with 1 s of sound.
 *   **[Mechanistic Interpretability](https://github.com/mmd607/mechanistic-interpretability):** finds and tests the algorithm a small transformer learned.
@@ -43,7 +41,10 @@ I am an undergraduate Computer Engineering student specializing in **Artificial 
 *   **[Private Federated Learning](https://github.com/mmd607/private-federated-learning):** federated learning and differential privacy from scratch, with the cost of each measured.
 *   **[Autodiff Framework](https://github.com/mmd607/autodiff-framework):** a small deep learning framework in NumPy, checked step by step against PyTorch.
 *   **[Visual Inspection AI](https://github.com/mmd607/visual-inspection-ai):** finds surface defects with and without labels (synthetic images).
-*   **🔬 Scientific Research Manuscripts:** Active research contributions targeting high-impact journals (e.g., *Scientific Reports* - Nature Portfolio) focused on cutting-edge AI methodologies.
+*   **[Fraud & Risk Intelligence](https://github.com/mmd607/fraud-risk-intelligence):** Fraud detection where only 0.17% of card transactions are fraud, with a risk decision engine and explanations. On held-out data: average precision 0.816, precision 0.973, recall 0.750.
+*   **[Meeting Intelligence Platform](https://github.com/mmd607/meeting-intelligence-platform):** Turns meeting audio into a transcript with separate speakers, then finds topics, decisions and action items. Each one links back to the moment it was said.
+*   **[MindStream AI](https://github.com/mmd607/MindStream-AI):** Turns a project idea into linked requirements, architecture, tasks and risks, and checks the plan for missing roles and dependency cycles. The default planner uses templates, not an LLM.
+*   **[Project Intelligence Manager](https://github.com/mmd607/Project-Management-3D):** Shows local project folders as a map you can explore, with a health score for each project and the reasons behind it.
 
 ---
 
